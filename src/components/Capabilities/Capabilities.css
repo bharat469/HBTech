@@ -1,0 +1,127 @@
+.capabilities-section {
+  padding-top: 128px;
+  padding-bottom: 128px;
+  padding-left: 24px;
+  padding-right: 24px;
+  max-width: 1280px; /* max-w-7xl */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.capabilities-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.capabilities-title {
+  font-size: 36px; /* text-4xl */
+  font-weight: 900; /* font-black */
+  color: white;
+  margin-bottom: 24px;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .capabilities-title {
+    font-size: 48px; /* text-5xl */
+  }
+}
+
+.capabilities-subtitle {
+  color: #71717a; /* zinc-500 */
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.capability-card {
+  padding: 40px;
+  border-radius: 32px;
+  background-color: rgba(24, 24, 27, 0.3); /* bg-zinc-900/30 */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.capability-card:hover {
+  border-color: rgba(6, 182, 212, 0.2);
+  background-color: rgba(24, 24, 27, 0.5);
+}
+
+.card-icon-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 32px;
+  opacity: 0.05;
+  transition: opacity 0.5s ease;
+}
+
+.capability-card:hover .card-icon-bg {
+  opacity: 0.1;
+}
+
+.icon-container {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background-color: rgba(6, 182, 212, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #22d3ee;
+  margin-bottom: 32px;
+  transition: all 0.5s ease;
+}
+
+.capability-card:hover .icon-container {
+  background-color: rgba(6, 182, 212, 0.2);
+  transform: scale(1.1);
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+  letter-spacing: -0.025em;
+}
+
+.card-description {
+  color: #71717a; /* zinc-500 */
+  font-size: 16px;
+  line-height: 1.625;
+  transition: color 0.5s ease;
+}
+
+.capability-card:hover .card-description {
+  color: #a1a1aa; /* zinc-400 */
+}
+
+.icon-small {
+  width: 32px;
+  height: 32px;
+}
+
+.icon-large {
+  width: 96px;
+  height: 96px;
+}
