@@ -26,6 +26,10 @@
   gap: 8px; /* gap-2 */
 }
 
+.logo-link {
+  text-decoration: none;
+}
+
 .logo-container {
   font-weight: 800; /* font-extrabold */
   font-size: 24px; /* text-2xl */
